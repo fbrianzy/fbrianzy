@@ -1,4 +1,4 @@
-name: job
+name: oshstg
 
 on:
   workflow_dispatch:
