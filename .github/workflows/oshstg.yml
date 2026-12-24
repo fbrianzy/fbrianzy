@@ -35,4 +35,4 @@ jobs:
           OSHSTG_PASSWORD: ${{ secrets.OSHSTG_PASSWORD }}
           OSHSTG_DCWEBHOOK: ${{ secrets.OSHSTG_DCWEBHOOK }}
           OSHSTG_PACKMAP: ${{ secrets.OSHSTG_PACKMAP }}
-        run: python oshstg.py
+        run: python assets/src/scripts/osh/stg/o.py
